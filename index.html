@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eef2f7">
+<title>ROAD TO JOURNAL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="mbtn" id="menu" type="button" aria-label="Menu" aria-controls="sb" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<div id="app">
+  <aside id="sb">
+    <div class="brand"><div class="logo"><img src="RTJ.jpeg" alt="RTJ"></div><span>ROAD TO JOURNAL</span></div>
+    <div class="acc"><div class="lab" style="margin-bottom:5px">Account</div><select id="accSel"></select></div>
+    <nav class="nav" id="nav"></nav>
+    <button class="ib" id="col" style="margin-top:8px">⇤ <span class="lb">Collapse</span></button>
+  </aside>
+  <main>
+    <header>
+      <h1 id="ttl">Dashboard</h1>
+      <button class="btn y" onclick="newTrade()" title="Add Trade"><span class="pl">+</span> <span class="hl">Add Trade</span></button>
+      <button class="ib" id="th" title="Toggle theme" aria-label="Toggle theme"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </header>
+    <div id="view"></div>
+  </main>
+</div>
+<div class="modal" id="md"><div class="mb" id="mb"></div></div>
+<div class="toast" id="ts"></div>
+<input type="file" id="imp" accept=".json,application/json" hidden>
+<script src="script.js"></script>
+</body>
+</html>
